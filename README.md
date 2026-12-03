@@ -1,163 +1,201 @@
-## Hi there 👋, I'm Vartika !
+
+# 💜 Hey there, I'm Vartika Dwivedi!
 
 <div align="center">
-  <table border="0">
-    <tr>
-      <!-- Lightened the background color to a very pale lavender-white -->
-      <td bgcolor="#F0F7FF" align="center" style="border-radius: 30px; padding: 50px; border: 1px solid #F3E5F5;">
-        <br>
-        <h1 align="center">
-          <font color="#6A1B9A" face="Georgia, serif">
-            <b>VARTIKA DWIVEDI</b>
-          </font>
-        </h1>
-        <!-- Animation color matches the lavender/purple aesthetic -->
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=9C27B0&center=true&vCenter=true&width=450&lines=Creative+Coder;Mandala+Artist;Python+%26+Java+Developer;Aesthetic+Designer" alt="Typing Animation" />
-        <br><br>
-  </table>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A1B9A,50:9C27B0,100:E1BEE7&height=200&section=header&text=Vartika%20Dwivedi&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Creative%20Coder%20%7C%20Developer%20%7C%20Mandala%20Artist&descAlignY=60&descSize=16" width="100%"/>
+
+### ✨ Turning creativity into code, and ideas into reality.
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=3000&pause=1000&color=BA68C8&center=true&vCenter=true&width=600&lines=Creative+Coder+%F0%9F%92%BB;Python+%26+Java+Developer+%F0%9F%90%8D;Mandala+Artist+%F0%9F%8E%A8;Exploring+the+World+of+DSA+%F0%9F%A7%A0;Building+Something+Beautiful+%E2%9C%A8" />
+
+<br/>
+
+[![Profile Views](https://komarev.com/ghpvc/?username=vartikadwivedi2005-code&label=PROFILE%20VIEWS&color=9C27B0&style=for-the-badge)](https://github.com/vartikadwivedi2005-code)
+[![GitHub followers](https://img.shields.io/github/followers/vartikadwivedi2005-code?label=Followers&style=for-the-badge&color=BA68C8)](https://github.com/vartikadwivedi2005-code?tab=followers)
+
 </div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vartikadwivedi2005-code&color=9C27B0&style=flat-square&label=PROFILE+VIEWS" alt="Visitors" />
-</p>
+---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=9C27B0&height=2&section=header" width="100%"/>
-</p>
+## 🌷 About Me
 
-### 🎨 About Me
-I am a **Creative Coder & Mandala Artist** with a passion for blending intricate visual art with structured code.
+```python
+class Vartika:
+    def __init__(self):
+        self.name = "Vartika Dwivedi"
+        self.role = "Creative Coder & Developer"
+        self.languages = [
+            "Python", "Java", "C", "C++",
+            "JavaScript", "HTML", "CSS", "SQL"
+        ]
+        self.interests = [
+            "Software Development",
+            "Data Structures & Algorithms",
+            "Creative Coding",
+            "Mandala Art",
+            "Minimalist Design"
+        ]
+        self.currently_learning = [
+            "Java", "C++", "DSA", "Web Technologies"
+        ]
 
-* 🔭 **Currently focused on:** Core development skills and web technologies.
-* 🌱 **Learning Path:** Mastering **Java** and **C++** for Data Structures & Algorithms.
-* 🎨 **Artistry:** Specialist in **Mandala Art**, bringing intricate design to digital spaces.
-* 💬 **Ask me about:** The intersection of art and programming.
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=9C27B0&height=2&section=header" width="100%"/>
-</p>
-
-### ☁️ Beyond the Code
-- 🎨 **Creative Flow:** Often found sketching mandalas when the logic gets too heavy.
-- ✈️ **Exploring:** Love documenting travels through virtual diaries.
-- 🍵 **Vibe:** Deeply into minimalist design and "Pinterest-perfect" workspaces.
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=9C27B0&height=2&section=header" width="100%"/>
-</p>
-
-### 🛠 Tech Stack
-
-<h4 align="center">💻 Languages</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/c-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
-
-<h4 align="center">⚙️ Tools & Software</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white" />
-  <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" />
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=9C27B0&height=2&section=header" width="100%"/>
-</p>
+    def say_hello(self):
+        print("Thanks for visiting my digital space! 💜")
 
 
-### 📈 Activity & Coding Stats
+me = Vartika()
+me.say_hello()
+```
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vartikadwivedi2005-code&theme=tokyonight&hide_border=true" height="160" />
-</p>
+- 🔭 Exploring software development and building creative projects.
+- 🌱 Strengthening my Java, C++ and Data Structures & Algorithms skills.
+- 🎨 Blending art, imagination and technology through creative coding.
+- 🧠 Love solving problems and learning something new every day.
+- ✈️ Enjoy travelling, documenting memories and discovering inspiration.
+- 💬 Ask me about programming, creativity and the art of coding.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vartikadwivedi2005-code&bg_color=0D1117&color=9C27B0&line=9C27B0&point=FFFFFF&area=true&hide_border=true" width="100%" />
-</p>
+---
 
+## 💻 My Tech Universe
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vartikadwivedi2005-code&layout=compact&theme=tokyonight&hide_border=true" height="180" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=9C27B0&height=2&section=header" width="100%"/>
-</p>
+### 👩‍💻 Programming Languages
 
-### 🏆 Trophies
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=vartikadwivedi2005-code&theme=tokyonight&no-bg=true&margin-w=15&column=7" alt="Vartika's Trophies" />
-  </a>
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,java,c,cpp,mysql&theme=dark" />
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=9C27B0&height=2&section=header" width="100%"/>
-</p>
+### ⚙️ Tools & Technologies
 
-### 🚀 Featured Creations
+<img src="https://skillicons.dev/icons?i=vscode,idea,git,github,figma,canva&theme=dark" />
 
-| Project | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **🧠 Interactive Quiz** | Sleek, timed quiz engine featuring dynamic feedback and state guards. | `HTML/CSS/JS` | [Repo](https://github.com/vartikadwivedi2005-code/Quiz_implementation.git) |
-| **🌐 Portfolio Website** | A minimalist, elegant space showcasing my code and canvas. | `HTML` `CSS` | [Repo](https://github.com/vartikadwivedi2005-code/Portfolio_web.git) |
-| **🐍 Snake Game** | Classic interactive puzzle with smooth control logic. | `HTML/CSS/JS` | [Repo](https://github.com/vartikadwivedi2005-code/snakeGame_Vartika.git) |
-| **❌ Tic-Tac-Toe** | Elegant, zero-lag interactive board game. | `HTML/CSS/JS` | [Repo](https://github.com/vartikadwivedi2005-code/Tic-Tac-Toe.git) |
+</div>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=9C27B0&height=2&section=header" width="100%"/>
-</p>
+---
 
-### 📬 Connect with Me
-<p align="center">
-  <a href="https://github.com/vartikadwivedi2005-code" target="blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/vartika-dwivedi-38b638313" target="blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://leetcode.com/u/Vartika_Dwi/" target="blank">
-    <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" />
-  </a>
-  <a href="mailto:vartikadwivedi2005@gmail.com" target="blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+## 🚀 Things I've Created
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=9C27B0&height=2&section=header" width="100%"/>
-</p>
+| ✨ Project | 💡 What It Does | 🛠️ Built With |
+|:---|:---|:---|
+| 🧠 **Interactive Quiz** | Timed quiz with dynamic feedback and interactive logic | HTML, CSS, JS |
+| 🌐 **Portfolio Website** | A minimalist space showcasing my work | HTML, CSS |
+| 🐍 **Snake Game** | A classic game with interactive controls | HTML, CSS, JS |
+| ❌ **Tic-Tac-Toe** | A simple and interactive two-player game | HTML, CSS, JS |
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Daily Motto" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=60&section=footer" width="100%"/>
-</p>
+[![Quiz](https://img.shields.io/badge/🧠_Interactive_Quiz-9C27B0?style=for-the-badge)](https://github.com/vartikadwivedi2005-code/Quiz_implementation)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-7E57C2?style=for-the-badge)](https://github.com/vartikadwivedi2005-code/Portfolio_web)
+[![Snake](https://img.shields.io/badge/🐍_Snake_Game-AB47BC?style=for-the-badge)](https://github.com/vartikadwivedi2005-code/snakeGame_Vartika)
+[![Tic Tac Toe](https://img.shields.io/badge/❌_Tic_Tac_Toe-BA68C8?style=for-the-badge)](https://github.com/vartikadwivedi2005-code/Tic-Tac-Toe)
 
+</div>
 
-<p align="center">
-  <br>
-  <font face="Georgia" color="#6A1B9A" size="4">
-    <i>"Thank you for scrolling through my digital canvas! Let's build something beautiful together."</i>
-  </font>
-  <br>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=9C27B0&height=2&section=header" width="100%"/>
-</p>
+---
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=3000&pause=1000&color=9C27B0&center=true&vCenter=true&width=600&lines=Coding+is+the+art+of+logic.;Creativity+takes+courage.;Stay+curious.+Stay+creative." alt="Quote Animation" />
-</p>
+## 🎯 Currently Working Towards
+
+<div align="center">
+
+| 🌱 Goal | ✨ Focus |
+|:---|:---|
+| 🧠 Problem Solving | Improving DSA skills |
+| ☕ Java Development | Strengthening programming fundamentals |
+| ⚡ C++ | Exploring efficient problem-solving |
+| 🌐 Web Development | Creating beautiful interactive websites |
+| 🚀 Projects | Turning creative ideas into working applications |
+
+</div>
+
+---
+
+## 🎨 Beyond Programming
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/🎨_Mandala_Art-Creativity-9C27B0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/✈️_Travel-Exploration-BA68C8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/☁️_Aesthetic_Design-Inspiration-CE93D8?style=for-the-badge"/>
+
+</div>
+
+- 🪷 **Mandala Art:** Finding beauty in patterns, symmetry and details.
+- 📸 **Travel Diaries:** Collecting memories and inspiration from new places.
+- 🎀 **Aesthetic Design:** Exploring minimalism, colors and beautiful layouts.
+- ☕ **Creative Thinking:** Turning random ideas into something meaningful.
+
+---
+
+## 📊 My GitHub Universe
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=vartikadwivedi2005-code&show_icons=true&theme=tokyonight&hide_border=true&title_color=CE93D8&icon_color=BA68C8&text_color=E1BEE7&bg_color=0D1117&rank_icon=github" height="170"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vartikadwivedi2005-code&layout=compact&theme=tokyonight&hide_border=true&title_color=CE93D8&text_color=E1BEE7&bg_color=0D1117" height="170"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=vartikadwivedi2005-code&theme=tokyonight&hide_border=true&ring=BA68C8&fire=CE93D8&currStreakLabel=CE93D8" width="80%"/>
+
+</div>
+
+### 📈 My Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vartikadwivedi2005-code&bg_color=0D1117&color=CE93D8&line=9C27B0&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🏆 Achievements & Milestones
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=vartikadwivedi2005-code&theme=discord&no-frame=true&no-bg=true&margin-w=10&column=4" width="100%"/>
+
+</div>
+
+---
+
+## 🧩 Let's Connect & Create!
+
+<div align="center">
+
+<a href="https://github.com/vartikadwivedi2005-code">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/vartika-dwivedi-38b638313">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/Vartika_Dwi/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="mailto:vartikadwivedi2005@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### 💌 Open to learning, collaboration and creative opportunities!
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A1B9A,50:9C27B0,100:E1BEE7&height=120&section=footer" width="100%"/>
+
+### 💜 "Code with logic. Create with imagination. Live with curiosity."
+
+**Thanks for visiting my little corner of GitHub!**
+
+*Keep creating. Keep exploring. Keep growing. ✨*
+
+</div>
+
 
