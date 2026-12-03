@@ -12,6 +12,7 @@
 <br/>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=vartikadwivedi2005-code&label=PROFILE%20VIEWS&color=9C27B0&style=for-the-badge)](https://github.com/vartikadwivedi2005-code)
+
 [![GitHub followers](https://img.shields.io/github/followers/vartikadwivedi2005-code?label=Followers&style=for-the-badge&color=BA68C8)](https://github.com/vartikadwivedi2005-code?tab=followers)
 
 </div>
@@ -25,10 +26,12 @@ class Vartika:
     def __init__(self):
         self.name = "Vartika Dwivedi"
         self.role = "Creative Coder & Developer"
+
         self.languages = [
             "Python", "Java", "C", "C++",
             "JavaScript", "HTML", "CSS", "SQL"
         ]
+
         self.interests = [
             "Software Development",
             "Data Structures & Algorithms",
@@ -36,6 +39,7 @@ class Vartika:
             "Mandala Art",
             "Minimalist Design"
         ]
+
         self.currently_learning = [
             "Java", "C++", "DSA", "Web Technologies"
         ]
@@ -85,8 +89,11 @@ me.say_hello()
 <div align="center">
 
 [![Quiz](https://img.shields.io/badge/🧠_Interactive_Quiz-9C27B0?style=for-the-badge)](https://github.com/vartikadwivedi2005-code/Quiz_implementation)
+
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-7E57C2?style=for-the-badge)](https://github.com/vartikadwivedi2005-code/Portfolio_web)
+
 [![Snake](https://img.shields.io/badge/🐍_Snake_Game-AB47BC?style=for-the-badge)](https://github.com/vartikadwivedi2005-code/snakeGame_Vartika)
+
 [![Tic Tac Toe](https://img.shields.io/badge/❌_Tic_Tac_Toe-BA68C8?style=for-the-badge)](https://github.com/vartikadwivedi2005-code/Tic-Tac-Toe)
 
 </div>
@@ -130,17 +137,21 @@ me.say_hello()
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=vartikadwivedi2005-code&show_icons=true&theme=tokyonight&hide_border=true&title_color=CE93D8&icon_color=BA68C8&text_color=E1BEE7&bg_color=0D1117&rank_icon=github" height="170"/>
+### 💜 GitHub Statistics
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vartikadwivedi2005-code&layout=compact&theme=tokyonight&hide_border=true&title_color=CE93D8&text_color=E1BEE7&bg_color=0D1117" height="170"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vartikadwivedi2005-code&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=vartikadwivedi2005-code&theme=tokyonight&hide_border=true&ring=BA68C8&fire=CE93D8&currStreakLabel=CE93D8" width="80%"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vartikadwivedi2005-code&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" />
 
-</div>
+<br/><br/>
 
-### 📈 My Contribution Graph
+### 🔥 Contribution Streak
 
-<div align="center">
+<img width="70%" src="https://streak-stats.demolab.com?user=vartikadwivedi2005-code&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+### 📈 Contribution Graph
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=vartikadwivedi2005-code&bg_color=0D1117&color=CE93D8&line=9C27B0&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
@@ -197,5 +208,3 @@ me.say_hello()
 *Keep creating. Keep exploring. Keep growing. ✨*
 
 </div>
-
-
