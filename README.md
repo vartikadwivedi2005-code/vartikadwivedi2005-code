@@ -71,7 +71,7 @@ me.say_hello()
 
 ### ⚙️ Tools & Technologies
 
-<img src="https://skillicons.dev/icons?i=vscode,idea,git,github,figma,canva&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github,canva,idea,python&theme=dark" />
 
 </div>
 
